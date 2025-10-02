@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UHH Token — BNB Smart Chain</title>
+  <meta name="description" content="UHH is a community‑driven BEP‑20 token on BNB Smart Chain (1,000,000 supply). OpenZeppelin ERC‑20, no transfer taxes. Contract & ownership verified on BscScan."/>
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="UHH Token — BSC" />
+  <meta property="og:description" content="Community‑driven BEP‑20 token on BNB Smart Chain. Supply 1,000,000 UHH." />
+  <meta property="og:image" content="https://gist.githubusercontent.com/bigbeats34/45e3479298b46f4a6be01d29d5d227ad/raw/uhh-logo.svg" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" type="image/svg+xml" href="https://gist.githubusercontent.com/bigbeats34/45e3479298b46f4a6be01d29d5d227ad/raw/uhh-logo.svg" />
+  <style>
+    :root{
+      --bg: #0b0b10; --card:#12121a; --muted:#9aa3b2; --text:#f5f7ff; --accent1:#ff7a00; --accent2:#6b5bff; --brand:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(135deg,var(--bg),#0f1022 60%,#0d0b12);color:var(--text);font:16px/1.6 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"}
+    .wrap{max-width:1080px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;gap:14px;padding:16px 0}
+    .logo{width:36px;height:36px;border-radius:10px;box-shadow:0 0 0 1px rgba(255,255,255,.06)}
+    nav{margin-left:auto;display:flex;gap:12px}
+    nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.05)}
+    nav a:hover{background:rgba(255,255,255,.1)}
+
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:32px 0}
+    .hero h1{font-size:42px;line-height:1.1;margin:0 0 10px;background:linear-gradient(90deg,var(--accent1),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:18px}
+
+    .row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .row .card h3{margin:0 0 6px;font-size:16px}
+
+    .mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#fff;padding:10px 14px;border:0;border-radius:12px;cursor:pointer}
+    .btn.alt{background:#222}
+    .btn:active{transform:translateY(1px)}
+
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    section{margin:28px 0}
+    h2{margin:0 0 10px}
+    ul{margin:8px 0 0 18px}
+
+    footer{margin-top:36px;padding:22px 0;color:var(--muted);border-top:1px solid rgba(255,255,255,.08)}
+    a{color:#b5c1ff}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.06);font-size:12px}
+
+    @media (max-width:850px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .row{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img class="logo" alt="UHH logo" src="https://gist.githubusercontent.com/bigbeats34/45e3479298b46f4a6be01d29d5d227ad/raw/uhh-logo.svg" />
+      <strong>UHH Token</strong>
+      <span class="pill">BNB Smart Chain</span>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#tokenomics">Tokenomics</a>
+        <a href="#links">Links</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Community‑driven BEP‑20</h1>
+        <p>UHH is a simple, transparent ERC‑20 implementation on BNB Smart Chain. No transfer taxes. Supply is fixed at <strong>1,000,000 UHH</strong>. Contract & ownership are verified on BscScan.</p>
+        <div class="card">
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <div>
+              <div style="font-size:12px;color:var(--muted);">Contract</div>
+              <div id="addr" class="mono">0xB09c0a4041d8362D0036AaE6fC4d22d6903789eb</div>
+            </div>
+            <button class="btn alt" onclick="copyAddr()">Copy</button>
+            <a class="btn" href="https://bscscan.com/token/0xB09c0a4041d8362D0036AaE6fC4d22d6903789eb" target="_blank" rel="noopener">View on BscScan</a>
+            <button class="btn" onclick="addToMM()">Add to MetaMask</button>
+          </div>
+        </div>
+        <div class="row">
+          <div class="card"><h3>Total Supply</h3><div class="mono">1,000,000 UHH</div></div>
+          <div class="card"><h3>Decimals</h3><div class="mono">18</div></div>
+          <div class="card"><h3>Network</h3><div class="mono">BSC Mainnet (56)</div></div>
+        </div>
+      </div>
+      <div class="card">
+        <img alt="UHH cover" src="https://gist.githubusercontent.com/bigbeats34/45e3479298b46f4a6be01d29d5d227ad/raw/uhh-logo.svg" style="width:100%;max-width:340px;display:block;margin:0 auto;"/>
+        <p style="color:var(--muted);text-align:center;margin:10px 0 0">Simple, verifiable, community‑owned.</p>
+      </div>
+    </section>
+
+    <section id="tokenomics" class="grid">
+      <div class="card">
+        <h2>Tokenomics</h2>
+        <ul>
+          <li>Total supply: <strong>1,000,000 UHH</strong></li>
+          <li>Artist wallet: <span class="mono">0xC4E68b286482013B681d11662eA057C3647Ed22B</span> — <strong>200,000</strong></li>
+          <li>Marketing wallet: <span class="mono">0x3d6868Aa86DAAd060E8B4ed2ebC53FC90C36C92D</span> — <strong>100,000</strong></li>
+          <li>Airdrop pool (contract): <strong>50,000</strong></li>
+          <li>Remainder to deployer / LP: <strong>650,000</strong></li>
+          <li>No transfer taxes. Standard ERC‑20.</li>
+        </ul>
+      </div>
+      <div id="about" class="card">
+        <h2>About UHH</h2>
+        <p>UHH is a lightweight token experiment focused on clean tokenomics and verifiable on‑chain actions. Contract source code and address ownership are verified on BscScan for transparency.</p>
+        <p class="mono" style="font-size:12px;color:var(--muted)">Owner / deployer: 0xb3b06cf94745645123b3899EfF36b4F907b943bE</p>
+      </div>
+    </section>
+
+    <section id="links" class="grid">
+      <div class="card">
+        <h2>Links</h2>
+        <ul>
+          <li><a href="https://bscscan.com/address/0xB09c0a4041d8362D0036AaE6fC4d22d6903789eb#code" target="_blank" rel="noopener">BscScan (code)</a></li>
+          <li><a href="#" target="_blank" rel="noopener">PancakeSwap Pair (coming soon)</a></li>
+          <li><a href="#" target="_blank" rel="noopener">LP Lock (coming soon)</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Contact</h2>
+        <p>Official email: <a href="mailto:joshuachiekezie34@gmail.com">joshuachiekezie34@gmail.com</a></p>
+        <p>Twitter/X: <a href="#" target="_blank" rel="noopener">@yourhandle</a> · Telegram: <a href="#" target="_blank" rel="noopener">t.me/yourchannel</a></p>
+        <p style="color:var(--muted);font-size:12px">For listing sites (e.g., BscScan), the same email appears here for verification.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap" style="padding:0">
+        <div>© <span id="yr"></span> UHH. This site is for informational purposes only and does not constitute financial advice. Cryptocurrencies are risky; do your own research.</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function copyAddr(){
+      const t=document.getElementById('addr').textContent.trim();
+      navigator.clipboard.writeText(t).then(()=>{alert('Contract address copied');});
+    }
+    async function addToMM(){
+      if(!window.ethereum){alert('MetaMask not detected');return}
+      try{
+        // Ensure BSC mainnet (0x38). If user is on a different network, this will try to switch.
+        await window.ethereum.request({method:'wallet_switchEthereumChain', params:[{ chainId: '0x38' }]});
+      }catch(e){/* ignore if already correct */}
+      await window.ethereum.request({
+        method:'wallet_watchAsset',
+        params:{ type:'ERC20', options:{
+          address:'0xB09c0a4041d8362D0036AaE6fC4d22d6903789eb',
+          symbol:'UHH', decimals:18,
+          image:'https://gist.githubusercontent.com/bigbeats34/45e3479298b46f4a6be01d29d5d227ad/raw/uhh-logo.svg'
+        }}
+      });
+    }
+    document.getElementById('yr').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
